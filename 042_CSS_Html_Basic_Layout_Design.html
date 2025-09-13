@@ -1,0 +1,104 @@
+<html>
+<head>
+<title>42_CSS_Html_Basic_Layout_Design</title>
+<style>
+body{
+   font-family:arial,helvetica;
+   background:slategray;
+   margin:0;
+   padding:0;
+}
+
+#wrapper {
+         border:1px solid black;
+         width:1000px;
+         background:white;
+         margin:0 auto;
+}
+#header{
+        background:crimson;
+        height:100px;
+        color:white;
+}
+#header h1{
+        padding:30px 0 0 20px;
+}
+#menu{
+        background:lightsalmon;
+}
+#menu ul{
+        margin:0;
+        padding:0;
+}
+#menu li{
+
+        display:inline-block;
+}
+#menu li a{
+        display:block;
+        text-decoration:none;
+        padding:10px 13px;
+        color:black;
+}
+#menu li a:hover{
+        background:crimson;
+        color:white;
+}
+#content{
+        width:800px;
+        padding:10px;
+        float:left;
+        min-height:200px;
+        box-sizing:border-box;
+}
+#sidebar{
+        background:lightblue;
+        width:200px;
+        min-height:200px;
+        float:right;
+}
+#sidebar a{
+        text-decoration:none;
+        color:black;
+}
+#footer{
+        background:lightsalmon;
+        padding:5px 10px;
+        text-align:right;
+        clear:both;
+}
+</style>
+</head>
+<body>
+<div id="wrapper">
+<div id="header" class="xyz" style="border:10px solid green;" color="tan">
+<h1>CSS_Html_Basic_Layout_Design</h1>
+</div>
+<div id="menu">
+<ul>
+<li><a href="">Home</a></li>
+<li><a href="">About Us</a></li>
+<li><a href="">Gallery</a></li>
+<li><a href="">Contact Us</a></li>
+</ul>
+</div>
+<div id="content">
+<h2>Basic Layout Design</h2>
+<p>My name is akshay kumar shakya. My Father Name is Shri Ramautar Singh. My Mother Name is SMT Lajja Devi. I have two syster's and four Brothers. I am Oldest One.</p>
+<p>My villege Name is Gariya Bharapura post aliganj Dist Etah Utter Predesh 207247</p>
+</div>
+<div id="sidebar">
+<ul>
+<li><a href="">Home</a></li>
+<li><a href="">About Us</a></li>
+<li><a href="">Gallery</a></li>
+<li><a href="">Contact Us</a></li>
+</ul>
+</div>
+<div id="footer">
+akshaykumar@copyright 2023.
+</div>
+</div>
+<script src="js/Dom.js"></script>
+</body>
+</html>
